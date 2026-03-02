@@ -22,14 +22,14 @@
     "claude-code",
     "skill"
   ],
-  "author": "jeonghyeyoon",
+  "author": "haena-j",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jeonghyeyoon/design-skill.git"
+    "url": "git+https://github.com/haena-j/design-skill.git"
   },
   "bugs": {
-    "url": "https://github.com/jeonghyeyoon/design-skill/issues"
+    "url": "https://github.com/haena-j/design-skill/issues"
   },
-  "homepage": "https://github.com/jeonghyeyoon/design-skill#readme"
+  "homepage": "https://github.com/haena-j/design-skill#readme"
 }

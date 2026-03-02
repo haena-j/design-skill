@@ -37,7 +37,7 @@ When installed, Claude Code automatically applies these design guidelines when y
 
 ```bash
 # In Claude Code
-/plugin add jeonghyeyoon/design-skill
+/plugin add haena-j/design-skill
 ```
 
 ### Option 2: npm
@@ -55,7 +55,7 @@ cp -r node_modules/design-skill/skills/design-best-practices .claude/skills/
 ### Option 3: Manual
 
 ```bash
-git clone https://github.com/jeonghyeyoon/design-skill.git
+git clone https://github.com/haena-j/design-skill.git
 cp -r design-skill/skills/design-best-practices ~/.claude/skills/
 ```
 

@@ -3,11 +3,11 @@
   "version": "1.1.0",
   "description": "Comprehensive UI/UX design best practices skill for Claude Code. Covers design systems, color, typography, layout, components, navigation, responsive, accessibility, and quality checks.",
   "author": {
-    "name": "jeonghyeyoon",
-    "url": "https://github.com/jeonghyeyoon"
+    "name": "haena-j",
+    "url": "https://github.com/haena-j"
   },
-  "homepage": "https://github.com/jeonghyeyoon/design-skill",
-  "repository": "https://github.com/jeonghyeyoon/design-skill",
+  "homepage": "https://github.com/haena-j/design-skill",
+  "repository": "https://github.com/haena-j/design-skill",
   "license": "MIT",
   "keywords": [
     "design-system",
