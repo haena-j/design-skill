@@ -1,0 +1,35 @@
+{
+  "name": "design-skill",
+  "version": "1.1.0",
+  "description": "UI/UX design best practices skill for Claude Code",
+  "main": "skills/design-best-practices/SKILL.md",
+  "files": [
+    "skills/",
+    ".claude-plugin/",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "design-system",
+    "ui-ux",
+    "accessibility",
+    "wcag",
+    "typography",
+    "color-system",
+    "responsive-design",
+    "component-design",
+    "design-review",
+    "claude-code",
+    "skill"
+  ],
+  "author": "jeonghyeyoon",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeonghyeyoon/design-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeonghyeyoon/design-skill/issues"
+  },
+  "homepage": "https://github.com/jeonghyeyoon/design-skill#readme"
+}
